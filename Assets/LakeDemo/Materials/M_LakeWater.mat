@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7580401910224273144
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_LakeWater
+  m_Shader: {fileID: -6465566751694194690, guid: b69b33161f186e8468fd137eba9f5e6b, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _ENVIRONMENTREFLECTIONS_OFF
+  m_InvalidKeywords:
+  - 
+  - 1
+  - _PLAARREFLECTION
+  - _PLANAR
+  - _PLANAREFLECTION
+  - _PLANARREFLECTION
+  - _PLANARREFLECTION1
+  - _PLANARREFLECTION_ENVIRONMENTREFLECTIONS_OFF
+  - _PLANARREFLECTIONs
+  - _PLANRREFLECTION
+  - _PLNARREFLECTION
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _FoamNoiseTex:
+        m_Texture: {fileID: 2800000, guid: 70a5fc7be6f9cc24fa5850874cfc55cf, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RippleNormalTex:
+        m_Texture: {fileID: 2800000, guid: d2f417505f365ef4082b50de31480463, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_789fe684628241bd8792e69ed262af92_Texture_1_Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Amplitude: 0.3
+    - _CausticDistortion: 30
+    - _CausticPower: 4
+    - _CausticStrength: 1.5
+    - _Clarity: 7.5
+    - _ENVIRONMENTREFLECTIONS_OFF: 0
+    - _FoamNoiseScale: 0.25
+    - _FoamWidth: 0.1
+    - _FresnelPower: 4
+    - _ImpactFoamWidth: 0.1
+    - _PLANARREFLECTION: 1
+    - _PlanarDistortion: 0.1
+    - _PlanarEdgeFade: 0.05
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _RefractionStrength: 2
+    - _RippleFadeDistance: 60
+    - _RippleStrength: 0.05
+    - _Smoothness: 0.95
+    - _Steepness: 0.5
+    - _WaveHeightScale: 0.1
+    - _WaveLength: 6
+    m_Colors:
+    - _Caustic0: {r: 0.3, g: 0.1, b: 0.7, a: 2}
+    - _Caustic1: {r: -0.15, g: 0.25, b: 1.1, a: 2}
+    - _Color: {r: 0, g: 0, b: 0, a: 1}
+    - _DeepColor: {r: 0.16941082, g: 0.33460787, b: 0.4433962, a: 1}
+    - _FoamColor: {r: 0.6698113, g: 0.6698113, b: 0.6698113, a: 1}
+    - _ImpactRipple: {r: 0.8, g: 2.5, b: 0.3, a: 0.4}
+    - _Ripple0: {r: 0.3, g: 0.1, b: 0.1, a: 0.35}
+    - _Ripple1: {r: -0.15, g: 0.25, b: 0.1, a: 0.35}
+    - _Ripple1_1: {r: -0.15, g: 0.25, b: 0.25, a: 0.35}
+    - _ShallowColor: {r: 0.21764861, g: 0.62755185, b: 0.6320754, a: 1}
+    - _WaterColor: {r: 0.36040398, g: 0.61882615, b: 0.8584906, a: 1}
+    - _Wave0: {r: 1, g: 0.3, b: 0.09, a: 40}
+    - _Wave1: {r: -0.4, g: 1, b: 0.01, a: 60}
+    - _Wave2: {r: 0.7, g: -0.6, b: 0.01, a: 40}
+    - _Wave3: {r: -0.9, g: -0.5, b: 0.07, a: 10}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

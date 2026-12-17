@@ -1,0 +1,17 @@
+using UnityEngine;
+
+public class Floater : MonoBehaviour
+{
+    public Rigidbody rigidBody;
+    public float waterLevel = 0f;
+    public float depthBeforeSubmerged = 1f;
+    public float displacementAmount = 3f;
+
+    private void FixedUpdate() {
+        waterLevel = WaveManager.instance.GetWaveHeight(transform.position.x);
+        if (transform.position.y < waterLevel) {
+            float displacementMultiplier = Mathf.Clamp01((waterLevel - transform.position.y) / depthBeforeSubmerged) * displacementAmount;
+            rigidBody.AddForce(new Vector3(0f, Mathf.Abs(Physics.gravity.y) * displacementMultiplier, 0f), ForceMode.Acceleration);
+        }
+    }
+}
